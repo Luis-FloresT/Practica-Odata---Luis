@@ -1,17 +1,26 @@
 {
   "name": "practica_odata",
   "version": "1.0.0",
-  "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
   },
   "keywords": [],
-  "author": "",
+  "author": "Luis-FloresT <luis.flores676186@gmail.com>",
   "license": "ISC",
   "dependencies": {
     "express": "^5.1.0",
     "js2xmlparser": "^5.0.0",
     "xml2js": "^0.6.2"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Luis-FloresT/Practica-Odata.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Luis-FloresT/Practica-Odata/issues"
+  },
+  "homepage": "https://github.com/Luis-FloresT/Practica-Odata#readme",
+  "description": ""
 }
